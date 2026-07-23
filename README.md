@@ -12,8 +12,8 @@
 </head>
 <body>
     
-    <hr> <!--Cria uma linha horizontal-->
-    <!--================================================================================-->
+    <hr> <!--Cria uma linha horizontal-->   
+        <!--================================================================================-->
         <nav> <!--Cria um menu de navegação-->
             <a href="#Texto">Texto</a>
             <a href="#Lista">Lista</a>
@@ -24,7 +24,7 @@
 
     <hr>
 
-    <main>
+    <main> <!--Cria o conteúdo principal da página.-->
         <section id="texto">
             <h2>Elementos de Texto</h2>
             <p>A tag <strong>&lt;strong&gt;</strong> deixa o texto em negrito.</p>
@@ -34,12 +34,25 @@
             <p>A tag <mark>&lt;mark&gt;</mark> destaca o texto como um marcador neon.</p>
             <p>A tag <small>&lt;small&gt;</small> deixa o texto em menor tamanho.</p>
             <p>A tag <ins>&lt;ins&gt;</ins> representa um texto inserido.</p>
-            <p>A tag <span>&lt;span&gt;</span> é utilizada para destacar palavras em um texto.<br>
-                
-            </p>
+            <p>A tag <span>&lt;span&gt;</span> é utilizada para destacar palavras em um texto.</p><br>
             
-            <p>A tag <section>&lt;section&gt;</section> é utilizada para criar seções na página.</p>
-            <p>A tag <div>&lt;div&gt;</div> é utilizada para criar divisões na página.</p>
+            <p>A tag &lt;section&gt; é utilizada para criar seções na página.</p>
+            <p>A tag &lt;div&gt; é utilizada para criar divisões na página.</p><BR>
+        
+            <article>
+                <h3>Artigo</h3>
+                <p>A tag &lt;article&gt; é utilizada para criar artigos na página.</p>
+                <p>Este é um exemplo de artigo, que pode conter informações detalhadas sobre um determinado assunto.</p> 
+                <P> A tag &lt;article&gt; é útil para organizar o conteúdo de forma semântica, permitindo que os leitores e mecanismos de busca compreendam melhor a estrutura da página.</p>
+            </article>
+        
+            <aside>
+                <h3>Barra Lateral</h3>
+                <p>A tag &lt;aside&gt; é utilizada para criar uma barra lateral na página.</p>
+                <p>Este é um exemplo de barra lateral, que pode conter informações adicionais ou complementares ao conteúdo principal.</p>
+                <p>A tag &lt;aside&gt; é útil para destacar informações relevantes, como links relacionados, anúncios ou widgets, sem interferir no fluxo principal do conteúdo.</p>
+            </aside>
+        
         </section>
 
         <br><hr><br>
@@ -213,12 +226,6 @@
                     <strong>&lt;textarea&gt;:</strong> Uma caixa maior de várias linhas, ideal para mensagens ou comentários.<br>
                     <strong>&lt;select&gt;</strong> e <strong>&lt;option&gt;</strong>: Cria uma lista suspensa (menu dropdown) onde o usuário escolhe uma opção da lista.
                 </p>
-            
-            <strong>Botões</strong>
-                <p>
-                    <strong>&lt;button&gt;:</strong> Um botão clicável. 
-                    O atributo <strong>type="submit"</strong> envia os dados do formulário, e <strong>type="reset"</strong> limpa tudo o que foi digitado.
-                </p>
 
 
             <form>
@@ -240,23 +247,46 @@
                 <Label>Cor Favorita: </Label><br>
                 <input type="color" name="cor"><br>
                 <br>
-                <Label></Label>
+                <Label>Enviar Arquivo: </Label><br>
+                <input type="fille"><br>
+                <br>
+                <label>Volune: </label><br>
+                <input type="range"><br>
+                <br>
+                <label>Pesquisa: </label><br>
+                <input type="search"><br>
+                <br>
+                <label>Site: </label><br>
+                <input type="url"><br>
+                <br>
+                <label>Telefone: </label><br>
+                <input type="tel"><br>
                 <br>
                 <Label>Você é o que?: </Label><br>
                 <input type="radio" name="opcao" value="opcao1"> Homi <br>
                 <input type="radio" name="opcao" value="opcao2"> Muié <br>
                 <input type="radio" name="opcao" value="opcao3"> Batman <br>
+                <br>
+                <label>Interesses: </label><br>
+                <input type="checkbox"> HTML <br><!--Cria uma caixa de seleção-->
+                <input type="checkbox" name="interesse2" value="interesse2"> CSS <br>
+                <input type="checkbox" name="interesse3" value="interesse3"> JavaScript <br>
+                <br>
+                <strong>Botões</strong><br>
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
             </form>
             
         </section>
 
-
     </main>
 </body>
 
-<br><br><br><br><br><br><br>
+<br><br><br>
 
 <foot> <!--Rodapé da página-->
-    <p>&copy; 2026 Minha Página Web.</p>
+    <p>&copy; 2026 - Curso de desenvolvimento web - SENAI</P>
+        © 2026 - Todos os direitos reservados. <!-- Alt+0+1+6+9 = "©" -->
 </foot>
+
 </html>
